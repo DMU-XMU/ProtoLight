@@ -1,0 +1,9 @@
+2026-05-26 09:44:56,749 - proto.py[line:666] - INFO: load model .//last_model//new_target_proto_test_actor.pkl successfully
+2026-05-26 09:44:56,749 - proto.py[line:667] - INFO: load model .//last_model//new_target_proto_test_critic.pkl successfully
+2026-05-26 09:44:56,750 - proto.py[line:668] - INFO: load model .//last_model//new_target_proto_test_encoder.pkl successfully
+2026-05-26 09:44:56,750 - proto.py[line:669] - INFO: load model .//last_model//new_target_proto_test_proto.pkl successfully
+2026-05-26 09:45:39,371 - proto_eval.py[line:159] - INFO: terminated is True, frame_no is 2000, so this episode reach the end
+2026-05-26 09:45:39,373 - proto_eval.py[line:174] - INFO: episode 0 is done, the avg waiting time is 3.8050359452259315, the avg queue length is 40.2375
+2026-05-26 09:45:39,373 - proto_eval.py[line:60] - INFO: epoch 0 end
+2026-05-26 09:45:39,373 - proto_eval.py[line:64] - INFO: avg_waiting_time: 3.8050359452259315, waiting_time_std: 0.0
+2026-05-26 09:45:39,374 - proto_eval.py[line:65] - INFO: avg_queue_length: 40.2375, queue_length_std: 0.0
